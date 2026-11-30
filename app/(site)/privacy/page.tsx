@@ -77,6 +77,26 @@ export default function PrivacyPage() {
               hosting provider. They may process information only as needed to
               provide services to us or as required by law.
             </p>
+            <p className="mt-4">
+              We use Google Analytics to understand how visitors find and use
+              the website. Google Analytics uses cookies to collect information
+              such as pages visited, approximate location, and device type. You
+              can learn how Google uses this data at{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                className="text-navy underline underline-offset-2"
+              >
+                policies.google.com/technologies/partner-sites
+              </a>{" "}
+              and opt out with the{" "}
+              <a
+                href="https://tools.google.com/dlpage/gaoptout"
+                className="text-navy underline underline-offset-2"
+              >
+                Google Analytics opt-out browser add-on
+              </a>
+              .
+            </p>
           </section>
 
           <section>
