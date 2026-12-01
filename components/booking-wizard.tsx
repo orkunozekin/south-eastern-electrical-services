@@ -1,5 +1,6 @@
 "use client";
 
+import { sendGAEvent } from "@next/third-parties/google";
 import { formatInTimeZone, fromZonedTime } from "date-fns-tz";
 import { useEffect, useState, useTransition, type FormEvent } from "react";
 
@@ -168,6 +169,8 @@ export function BookingWizard({
         return;
       }
 
+      // No-op unless Google Analytics loaded. No personal details are sent.
+      sendGAEvent("event", "generate_lead", { form: "phone_callback" });
       setConfirmation(result.booking);
     });
   }
