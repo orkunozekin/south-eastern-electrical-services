@@ -64,7 +64,7 @@ automatically hides anything already booked or already in the past.
 ### Signing in
 
 1. Go to the admin sign-in page:
-   **https://southeasternelectrical.org/admin/login**
+   **https://seselectric.org/admin/login**
 2. Enter the **email** and **password** your developer set up for you.
 3. Click **Sign in**.
 
